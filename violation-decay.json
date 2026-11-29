@@ -1,25 +1,25 @@
 {
   "schema": "shadow.violation_decay.v1",
-  "generated_at": "2026-11-28T09:20:45.514746+00:00",
+  "generated_at": "2026-11-29T08:55:39.493826+00:00",
   "as_of": "2026-11-16T02:36:08+00:00",
   "source": "state/contract_violations.jsonl",
   "window_days": 7,
   "min_age_days": 14,
   "totals": {
-    "violations": 60,
+    "violations": 59,
     "contracts_in_log": 20,
     "failure_modes": 14,
     "severities": {
       "block": 31,
-      "warn": 29
+      "warn": 28
     },
-    "eligible_contracts": 4,
+    "eligible_contracts": 3,
     "cooled_contracts": 3,
-    "hotter_contracts": 1,
+    "hotter_contracts": 0,
     "net_cooling_events": 5,
-    "net_hotter_events": 4
+    "net_hotter_events": 0
   },
-  "headline": "completion-artifact cooled from 3 to 1 weekly hits; factual-claim-verification is the hottest remaining governance gap.",
+  "headline": "completion-artifact cooled from 3 to 1 weekly hits.",
   "cooled": [
     {
       "contract": "completion-artifact",
@@ -55,19 +55,7 @@
       "status": "cooled"
     }
   ],
-  "hotter": [
-    {
-      "contract": "factual-claim-verification",
-      "total": 9,
-      "first_seen": "2026-10-28T11:47:57+00:00",
-      "last_seen": "2026-11-10T17:36:30+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 5,
-      "delta": 4,
-      "pct_change": 400.0,
-      "status": "hotter"
-    }
-  ],
+  "hotter": [],
   "all_trends": [
     {
       "contract": "completion-artifact",
@@ -101,17 +89,6 @@
       "delta": -1,
       "pct_change": -25.0,
       "status": "cooled"
-    },
-    {
-      "contract": "factual-claim-verification",
-      "total": 9,
-      "first_seen": "2026-10-28T11:47:57+00:00",
-      "last_seen": "2026-11-10T17:36:30+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 5,
-      "delta": 4,
-      "pct_change": 400.0,
-      "status": "hotter"
     }
   ]
 }

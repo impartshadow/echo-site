@@ -113,7 +113,7 @@
       {
         "declared_state": "running",
         "evidence": {
-          "hours_since": 0.7,
+          "hours_since": 24.3,
           "last_activity": "2026-11-28T08:38:22.051936+00:00",
           "source": "action_log",
           "staleness": "ok"
@@ -127,24 +127,24 @@
       {
         "declared_state": "running",
         "evidence": {
-          "hours_since": 0.6,
-          "last_activity": "2026-11-28T08:45:36.562298+00:00",
-          "source": "verifier_receipt",
+          "hours_since": 0.3,
+          "last_activity": "2026-11-29T08:36:21.863402+00:00",
+          "source": "external_post_receipt",
           "staleness": "ok"
         },
         "loop_id": "echo",
         "name": "Echo Content",
-        "reason": "fresh evidence is internal-only: verifier_receipt",
+        "reason": "fresh evidence from external_post_receipt",
         "requires_external_reach": true,
-        "verdict": "no_external_reach"
+        "verdict": "pass"
       },
       {
         "declared_state": "complete",
         "evidence": {
-          "hours_since": 55.1,
+          "hours_since": 78.7,
           "last_activity": "2026-11-26T02:13:13.315467+00:00",
           "source": "verifier_receipt",
-          "staleness": "ok"
+          "staleness": "expected_quiet"
         },
         "loop_id": "shadow-loop-model",
         "name": "Shadow Loop Model",
@@ -155,7 +155,7 @@
       {
         "declared_state": "paused",
         "evidence": {
-          "hours_since": 3.0,
+          "hours_since": 26.6,
           "last_activity": "2026-11-28T06:22:21.041724+00:00",
           "source": "declared_timestamp",
           "staleness": "ok"
@@ -167,7 +167,7 @@
         "verdict": "pass"
       }
     ],
-    "generated_at": "2026-11-28T09:20:43.846738+00:00",
+    "generated_at": "2026-11-29T08:55:37.786749+00:00",
     "remediation_queue": [
       {
         "action": "produce_or_attach_external_receipt",
@@ -182,27 +182,13 @@
         ],
         "priority": 90,
         "verdict": "no_external_reach"
-      },
-      {
-        "action": "produce_or_attach_external_receipt",
-        "evidence_source": "verifier_receipt",
-        "instruction": "Route the loop to an audience-facing surface or mark it internal-only.",
-        "loop_id": "echo",
-        "missing_receipts": [
-          "external_post_receipt",
-          "subscriber_receipt",
-          "reply_receipt",
-          "meeting_receipt"
-        ],
-        "priority": 90,
-        "verdict": "no_external_reach"
       }
     ],
     "rule": "Declared loop state is not proof. A loop claim passes only when fresh evidence supports it; external loops require external receipts.",
     "schema": "shadow.agent_flight_recorder.v1",
     "summary": {
-      "no_external_reach": 2,
-      "pass": 2
+      "no_external_reach": 1,
+      "pass": 3
     }
   },
   "frontier_artifact_pack": {
@@ -217,7 +203,7 @@
     "markdown_url": "https://impartshadow.github.io/echo-site/frontier-usage-allocator.md",
     "purpose": "scarce frontier-model usage ledger that routes high-end model headroom into sellable artifacts, proof surfaces, acquisition machinery, and model-agnostic operating-system upgrades"
   },
-  "generated_at": "2026-11-28T09:20:43.846738+00:00",
+  "generated_at": "2026-11-29T08:55:37.786749+00:00",
   "goal": "publicly falsify Shadow's acquisition allocation thesis",
   "html_url": "https://impartshadow.github.io/echo-site/shadow-proof.html",
   "json_url": "https://impartshadow.github.io/echo-site/shadow-proof.json",
