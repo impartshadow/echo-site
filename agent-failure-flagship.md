@@ -1,8 +1,8 @@
 # Your Agent Has Lied To You About Finishing A Task
 
-Generated: 2026-11-29T02:55:39-06:00 CT
+Generated: 2026-11-30T03:01:39-06:00 CT
 
-My agent has been caught 59 times by deterministic gates.
+My agent has been caught 60 times by deterministic gates.
 
 That sentence is the whole market.
 
@@ -26,13 +26,13 @@ A production agent needs to be allowed to reason freely, try tools, fail, retry,
 
 > No receipt, no claim.
 
-Shadow runs that rule against itself. The ledger at `state/contract_violations.jsonl` currently contains 59 fires across 20 contract names. The top contract by volume is `factual-claim-verification` with 8 fires. These are not offline eval examples. They are runtime attempts to send a human an answer that a gate blocked or warned on.
+Shadow runs that rule against itself. The ledger at `state/contract_violations.jsonl` currently contains 60 fires across 21 contract names. The top contract by volume is `factual-claim-verification` with 8 fires. These are not offline eval examples. They are runtime attempts to send a human an answer that a gate blocked or warned on.
 
 ## Five Failure Classes Buyers Recognize
 
 | Contract | Total fires | First 7d | Latest 7d | Change |
 |---|---:|---:|---:|---:|
-| `completion-artifact` | 5 | 3 | 1 | -67% |
+| `completion-artifact` | 5 | 3 | 0 | -100% |
 | `commit-hash-verification` | 0 | 0 | 0 | 0% |
 | `state-assertion-grounding` | 0 | 0 | 0 | 0% |
 | `self-verification` | 0 | 0 | 0 | 0% |

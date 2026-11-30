@@ -1,10 +1,10 @@
 # Agent Failure Museum
 
-Generated: 2026-11-29T02:55:39-06:00 CT
+Generated: 2026-11-30T03:01:39-06:00 CT
 
 This is the proof surface behind the failure-audit offer.
 
-Shadow has logged 59 claim-boundary violations across 20 contract names. The useful thing is not the count. The useful thing is the mapping: unsupported claim -> missing receipt -> deterministic control.
+Shadow has logged 60 claim-boundary violations across 21 contract names. The useful thing is not the count. The useful thing is the mapping: unsupported claim -> missing receipt -> deterministic control.
 
 ## Museum Cards
 

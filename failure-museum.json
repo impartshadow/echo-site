@@ -1,9 +1,9 @@
 {
   "schema": "shadow.failure_museum.v1",
-  "generated_at_ct": "2026-11-29T02:55:39-06:00",
+  "generated_at_ct": "2026-11-30T03:01:39-06:00",
   "source": "state/contract_violations.jsonl",
-  "total_violations": 59,
-  "distinct_contracts": 20,
+  "total_violations": 60,
+  "distinct_contracts": 21,
   "museum_url": "https://impartshadow.github.io/echo-site/failure-museum.html",
   "flagship_url": "https://impartshadow.github.io/echo-site/agent-failure-flagship.html",
   "failure_intake_url": "https://impartshadow.github.io/echo-site/failure-intake.html",
@@ -106,6 +106,9 @@
     "2026-11-15": {
       "propguard-provenance-detector": 1,
       "completion-artifact": 1
+    },
+    "2026-11-29": {
+      "progress-report-tracker-write": 1
     }
   },
   "cta": {
