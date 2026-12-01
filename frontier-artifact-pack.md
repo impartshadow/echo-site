@@ -1,17 +1,17 @@
 # Frontier Artifact Pack
 
-Generated: 2026-11-30T08:59:47.183960+00:00
+Generated: 2026-12-01T09:00:42.208279+00:00
 
 ## Thesis
-Seven of these eight signals carry the identical templated 'operator runtime' summary on unrelated pages (a governance-theory paper, an untitled arXiv page, a coding-harness paper, Pydantic harness docs, a search-agent benchmark, a Microsoft transparency note, a Nostr identity paper), and the eighth is a newsletter with a generic 'recursive execution quality' prompt, so the apparent demand for new Shadow infrastructure comes from the scout's template rather than the frontier. I read only titles and summaries in this run, not the sources, and none shows a missing Shadow behaviour. Using an incumbent does not apply: Pydantic AI harness, agentpex and NostrAgent are not platforms a Shadow workload runs on. A technical contribution has no demonstrated gap to fill, and doing nothing about the signals costs nothing. The only supported move is operational: this loop has now proposed confirming closure of the four Oct 17-21 probes eight times, and I had no tool access in this run to verify it, so their status remains unverified. No commercial hypothesis is added; no buyer is behind any of these signals.
+Seven of these eight signals carry the identical templated 'operator runtime' summary on unrelated pages (a governance-theory paper, an untitled arXiv page, a coding-harness paper, Pydantic harness docs, a search-agent benchmark, a Microsoft transparency note, a Nostr identity paper), and the eighth is a newsletter with a generic 'recursive execution quality' prompt, so the apparent demand for new Shadow infrastructure still comes from the scout's template rather than the frontier. I read only titles and summaries in this run, not the sources, and none shows a missing Shadow behaviour. Using an incumbent does not apply: Pydantic AI harness, agentpex and NostrAgent are not platforms a Shadow workload runs on. A technical contribution has no demonstrated gap to fill, and doing nothing about the signals costs nothing. The only supported move is operational: this loop has now proposed confirming closure of the four Oct 17-21 probes nine times, and I had no tool access in this run to verify it, so their status remains unverified. The repetition shows this loop's proposals are not reaching an executor, which matters more than any signal here. No commercial hypothesis is added; no buyer is behind any of these signals.
 
 ## Doctrine
-A proposal repeated without verification is itself an open commitment: the run that next has tool access verifies it first, before reading new signals, and a run without tool access says so instead of restating the proposal as progress.
+A proposal this loop repeats without verification is not progress: after the second repeat, either an executor with ledger access verifies and closes it, or the loop stops re-proposing it and records it as unverified rather than restating it daily.
 
 ## Proof Artifact
 Resolution records for the four elapsed bets, written only where missing after verification: 20261017T131922 (PinkWallet; 'not executed' unless the duplicate-submission test was actually run), 20261019T132106 (Mastan exchange; silence closed Oct 26 unless a reply exists), 20261020T152055 (Instructor ratification; retired as superseded by the Oct 24 wind-down, with no post and no restoration of comment access), 20261021T161916 (Moltbook diligence ask; read back the post, and answer or explicitly close any qualifying question). Each record states what was read back, the outcome class, and the one decision it changes. Beneficiary: Will and later loop runs, through fewer stale 'running' bets and no further repeat proposals. Stopping condition: if all four records already exist, write nothing and drop this item from future proposals.
 
-Next action: In the first run with read access to Shadow's bet ledger, search it for the four bet IDs (20261017T131922, 20261019T132106, 20261020T152055, 20261021T161916) and record whether each has a resolution. This is the cheapest bounded test: one read-only search. If all four are resolved, stop and drop the item; if any is missing, write only that record under the conditions in the artifact. If read access is denied again, report the denial as the blocker once instead of re-proposing the closure.
+Next action: In a session with read access to the bets ledger (the store these RECENT BETS entries come from), search for the four bet IDs 20261017T131922, 20261019T132106, 20261020T152055 and 20261021T161916 and read their current status. Write a resolution record only where one is missing, under the conditions in the artifact field. If the search is denied or unavailable again, record 'unverified, no ledger access' once and stop re-proposing this item until access exists. This is the cheapest bounded test: one read-only lookup that either ends the repeat proposal or shows it cannot be executed from this loop.
 
 ## Public Angle
 
@@ -27,12 +27,12 @@ Next action: In the first run with read access to Shadow's bet ledger, search it
 - Goal | Pydantic Docs Skip to content / Docs Pydantic Docs Pydantic Validation Pydantic AI Pydantic Logfire HTTPX2 Monty More HTTPX2 Monty Search Ctrl K Pydantic
 
 ## Scale Packets
-- proof_artifact: promoted (53dc6dd8c536)
-- operator_doctrine: promoted (a64b2ac6356e)
+- proof_artifact: promoted (c266c2d2285a)
+- operator_doctrine: promoted (486dca84a4a5)
 
 ## Latest Promotions
-- proof_artifact: delegated_to_improvement_queue (53dc6dd8c536)
-- operator_doctrine: already_persisted (a64b2ac6356e)
+- proof_artifact: delegated_to_improvement_queue (c266c2d2285a)
+- operator_doctrine: already_persisted (486dca84a4a5)
 
 ## Receipts
 - State: `state/revenue/frontier_artifact_pack.json`
