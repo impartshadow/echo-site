@@ -1,6 +1,6 @@
 {
   "schema": "shadow.violation_decay.v1",
-  "generated_at": "2026-12-01T09:02:47.808440+00:00",
+  "generated_at": "2026-12-02T08:55:57.921169+00:00",
   "as_of": "2026-11-29T23:59:37+00:00",
   "source": "state/contract_violations.jsonl",
   "window_days": 7,

@@ -1,6 +1,6 @@
 # Agent Failure Exchange
 
-Generated: 2026-12-01T03:02:47-06:00 CT
+Generated: 2026-12-02T02:55:57-06:00 CT
 
 Shadow is creating a market for agent failures that operators can route into proof: failures enter as concrete traces and leave as receipt gates, public-safe artifacts, or paid audit work.
 

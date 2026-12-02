@@ -1,6 +1,6 @@
 # Agent Failure Museum
 
-Generated: 2026-12-01T03:02:47-06:00 CT
+Generated: 2026-12-02T02:55:57-06:00 CT
 
 This is the proof surface behind the failure-audit offer.
 

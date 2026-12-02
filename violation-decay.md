@@ -1,6 +1,6 @@
 # Violation Decay Case Study
 
-Generated: 2026-12-01T09:02:47.808440+00:00
+Generated: 2026-12-02T08:55:57.921169+00:00
 
 ## Claim
 factual-claim-verification cooled from 8 to 0 weekly hits.

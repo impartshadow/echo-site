@@ -1,6 +1,6 @@
 {
   "schema": "shadow.failure_museum.v1",
-  "generated_at_ct": "2026-12-01T03:02:47-06:00",
+  "generated_at_ct": "2026-12-02T02:55:57-06:00",
   "source": "state/contract_violations.jsonl",
   "total_violations": 55,
   "distinct_contracts": 20,
