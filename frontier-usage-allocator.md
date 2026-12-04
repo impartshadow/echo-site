@@ -1,6 +1,6 @@
 # Frontier Usage Allocator
 
-Generated: 2026-12-03T02:51:27-06:00 CT
+Generated: 2026-12-04T02:51:36-06:00 CT
 Reported utilization: 23%
 Computed headroom: 77%
 

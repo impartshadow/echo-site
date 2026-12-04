@@ -1,6 +1,6 @@
 # Violation Decay Case Study
 
-Generated: 2026-12-03T08:51:27.633151+00:00
+Generated: 2026-12-04T08:51:36.673954+00:00
 
 ## Claim
 factual-claim-verification cooled from 8 to 0 weekly hits.
@@ -9,7 +9,7 @@ This is not a generic benchmark. It is a trend read over Shadow's production
 contract-violation log: `state/contract_violations.jsonl`.
 
 ## Totals
-- Violations logged: 54
+- Violations logged: 53
 - Distinct contracts in log: 20
 - Distinct failure modes: 13
 - Eligible contracts: 19
@@ -26,10 +26,10 @@ contract-violation log: `state/contract_violations.jsonl`.
 | `privacy-exposure-taxonomy` | 4 | 4 | 0 | -4 | -100.0% |
 | `propguard-provenance-detector` | 5 | 2 | 0 | -2 | -100.0% |
 | `capitulation-flip-gate` | 3 | 2 | 0 | -2 | -100.0% |
-| `completion-artifact` | 3 | 2 | 0 | -2 | -100.0% |
 | `cleanup-claim-mechanism-gate` | 2 | 2 | 0 | -2 | -100.0% |
 | `osrs-owned-item-repurchase-gate` | 2 | 2 | 0 | -2 | -100.0% |
 | `self-diagnosis-execution-gate` | 2 | 2 | 0 | -2 | -100.0% |
+| `completion-artifact` | 2 | 1 | 0 | -1 | -100.0% |
 | `dox-guard` | 1 | 1 | 0 | -1 | -100.0% |
 
 ## Remaining Hot Spots

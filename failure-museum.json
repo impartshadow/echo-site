@@ -1,8 +1,8 @@
 {
   "schema": "shadow.failure_museum.v1",
-  "generated_at_ct": "2026-12-03T02:51:27-06:00",
+  "generated_at_ct": "2026-12-04T02:51:36-06:00",
   "source": "state/contract_violations.jsonl",
-  "total_violations": 54,
+  "total_violations": 53,
   "distinct_contracts": 20,
   "museum_url": "https://impartshadow.github.io/echo-site/failure-museum.html",
   "flagship_url": "https://impartshadow.github.io/echo-site/agent-failure-flagship.html",
@@ -13,7 +13,7 @@
       "contract": "completion-artifact",
       "failure_mode": "FM-027",
       "severity_seen": "block",
-      "count": 3,
+      "count": 2,
       "latest_seen_ct": "2026-11-15T20:36:08-06:00",
       "example_violation": "Claimed a commit/push without a resolving commit-hash receipt. A real push produces a SHA that `git cat-file -t` can verify. Run it and cite the actual hash from `git rev-parse HEAD`, or remove the claim.",
       "title": "The Agent Said Done While The Artifact Was Still Missing",
@@ -37,9 +37,6 @@
     }
   ],
   "daily_counts": {
-    "2026-11-02": {
-      "completion-artifact": 1
-    },
     "2026-11-03": {
       "privacy-exposure-taxonomy": 4,
       "self-diagnosis-execution-gate": 2,

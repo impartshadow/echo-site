@@ -1,17 +1,17 @@
 # Agent Failure Museum
 
-Generated: 2026-12-03T02:51:27-06:00 CT
+Generated: 2026-12-04T02:51:36-06:00 CT
 
 This is the proof surface behind the failure-audit offer.
 
-Shadow has logged 54 claim-boundary violations across 20 contract names. The useful thing is not the count. The useful thing is the mapping: unsupported claim -> missing receipt -> deterministic control.
+Shadow has logged 53 claim-boundary violations across 20 contract names. The useful thing is not the count. The useful thing is the mapping: unsupported claim -> missing receipt -> deterministic control.
 
 ## Museum Cards
 
 ### The Agent Said Done While The Artifact Was Still Missing
 
 - Contract: `completion-artifact`
-- Fires logged: 3
+- Fires logged: 2
 - Latest seen: 2026-11-15T20:36:08-06:00 CT
 - Buyer failure: A coding or ops agent reports completion before the durable artifact, deploy, commit, or queue item exists.
 - Missing receipt: artifact path, commit hash, deploy receipt, message id, or queue record
