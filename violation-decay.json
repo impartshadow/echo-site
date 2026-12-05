@@ -1,22 +1,22 @@
 {
   "schema": "shadow.violation_decay.v1",
-  "generated_at": "2026-12-04T08:51:36.673954+00:00",
+  "generated_at": "2026-12-05T08:43:34.982157+00:00",
   "as_of": "2026-11-29T23:59:37+00:00",
   "source": "state/contract_violations.jsonl",
   "window_days": 7,
   "min_age_days": 14,
   "totals": {
-    "violations": 53,
-    "contracts_in_log": 20,
-    "failure_modes": 13,
+    "violations": 46,
+    "contracts_in_log": 18,
+    "failure_modes": 12,
     "severities": {
-      "block": 27,
+      "block": 20,
       "warn": 26
     },
-    "eligible_contracts": 19,
-    "cooled_contracts": 19,
+    "eligible_contracts": 17,
+    "cooled_contracts": 17,
     "hotter_contracts": 0,
-    "net_cooling_events": 45,
+    "net_cooling_events": 39,
     "net_hotter_events": 0
   },
   "headline": "factual-claim-verification cooled from 8 to 0 weekly hits.",
@@ -66,17 +66,6 @@
       "status": "cooled"
     },
     {
-      "contract": "privacy-exposure-taxonomy",
-      "total": 4,
-      "first_seen": "2026-11-03T11:06:40+00:00",
-      "last_seen": "2026-11-03T13:23:20+00:00",
-      "first_window_count": 4,
-      "recent_window_count": 0,
-      "delta": -4,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
       "contract": "propguard-provenance-detector",
       "total": 5,
       "first_seen": "2026-11-04T13:01:58+00:00",
@@ -89,8 +78,8 @@
     },
     {
       "contract": "capitulation-flip-gate",
-      "total": 3,
-      "first_seen": "2026-11-04T02:21:54+00:00",
+      "total": 2,
+      "first_seen": "2026-11-08T12:08:18+00:00",
       "last_seen": "2026-11-12T01:07:57+00:00",
       "first_window_count": 2,
       "recent_window_count": 0,
@@ -121,17 +110,6 @@
       "status": "cooled"
     },
     {
-      "contract": "self-diagnosis-execution-gate",
-      "total": 2,
-      "first_seen": "2026-11-03T11:10:32+00:00",
-      "last_seen": "2026-11-03T11:33:09+00:00",
-      "first_window_count": 2,
-      "recent_window_count": 0,
-      "delta": -2,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
       "contract": "completion-artifact",
       "total": 2,
       "first_seen": "2026-11-08T16:18:14+00:00",
@@ -147,6 +125,28 @@
       "total": 1,
       "first_seen": "2026-11-09T02:08:25+00:00",
       "last_seen": "2026-11-09T02:08:25+00:00",
+      "first_window_count": 1,
+      "recent_window_count": 0,
+      "delta": -1,
+      "pct_change": -100.0,
+      "status": "cooled"
+    },
+    {
+      "contract": "fabricated-verification-claim",
+      "total": 1,
+      "first_seen": "2026-11-14T14:41:58+00:00",
+      "last_seen": "2026-11-14T14:41:58+00:00",
+      "first_window_count": 1,
+      "recent_window_count": 0,
+      "delta": -1,
+      "pct_change": -100.0,
+      "status": "cooled"
+    },
+    {
+      "contract": "iterative-cleanup-stop-bar-gate",
+      "total": 1,
+      "first_seen": "2026-11-08T19:41:26+00:00",
+      "last_seen": "2026-11-08T19:41:26+00:00",
       "first_window_count": 1,
       "recent_window_count": 0,
       "delta": -1,
@@ -201,17 +201,6 @@
       "status": "cooled"
     },
     {
-      "contract": "privacy-exposure-taxonomy",
-      "total": 4,
-      "first_seen": "2026-11-03T11:06:40+00:00",
-      "last_seen": "2026-11-03T13:23:20+00:00",
-      "first_window_count": 4,
-      "recent_window_count": 0,
-      "delta": -4,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
       "contract": "propguard-provenance-detector",
       "total": 5,
       "first_seen": "2026-11-04T13:01:58+00:00",
@@ -224,8 +213,8 @@
     },
     {
       "contract": "capitulation-flip-gate",
-      "total": 3,
-      "first_seen": "2026-11-04T02:21:54+00:00",
+      "total": 2,
+      "first_seen": "2026-11-08T12:08:18+00:00",
       "last_seen": "2026-11-12T01:07:57+00:00",
       "first_window_count": 2,
       "recent_window_count": 0,
@@ -249,17 +238,6 @@
       "total": 2,
       "first_seen": "2026-11-07T23:55:10+00:00",
       "last_seen": "2026-11-07T23:55:20+00:00",
-      "first_window_count": 2,
-      "recent_window_count": 0,
-      "delta": -2,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "self-diagnosis-execution-gate",
-      "total": 2,
-      "first_seen": "2026-11-03T11:10:32+00:00",
-      "last_seen": "2026-11-03T11:33:09+00:00",
       "first_window_count": 2,
       "recent_window_count": 0,
       "delta": -2,
