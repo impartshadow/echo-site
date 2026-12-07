@@ -1,16 +1,16 @@
 {
   "schema": "shadow.violation_decay.v1",
-  "generated_at": "2026-12-06T08:55:33.113426+00:00",
+  "generated_at": "2026-12-07T08:50:54.876281+00:00",
   "as_of": "2026-11-29T23:59:37+00:00",
   "source": "state/contract_violations.jsonl",
   "window_days": 7,
   "min_age_days": 14,
   "totals": {
-    "violations": 41,
+    "violations": 40,
     "contracts_in_log": 17,
     "failure_modes": 12,
     "severities": {
-      "block": 18,
+      "block": 17,
       "warn": 23
     },
     "eligible_contracts": 16,
@@ -56,8 +56,8 @@
     },
     {
       "contract": "crypto-price-claim-guard",
-      "total": 4,
-      "first_seen": "2026-11-05T18:06:06+00:00",
+      "total": 3,
+      "first_seen": "2026-11-10T16:20:52+00:00",
       "last_seen": "2026-11-14T14:40:07+00:00",
       "first_window_count": 3,
       "recent_window_count": 0,
@@ -191,8 +191,8 @@
     },
     {
       "contract": "crypto-price-claim-guard",
-      "total": 4,
-      "first_seen": "2026-11-05T18:06:06+00:00",
+      "total": 3,
+      "first_seen": "2026-11-10T16:20:52+00:00",
       "last_seen": "2026-11-14T14:40:07+00:00",
       "first_window_count": 3,
       "recent_window_count": 0,
