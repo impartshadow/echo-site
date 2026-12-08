@@ -1,12 +1,12 @@
 # Frontier Artifact Pack
 
-Generated: 2026-12-07T08:49:34.449709+00:00
+Generated: 2026-12-08T08:53:57.308939+00:00
 
 ## Thesis
-The contrarian read is that this batch contains no frontier signal: seven of the eight items carry the identical templated 'operator runtime' summary on unrelated pages (a governance-theory paper, the MobileUse Android agent repo, a multi-agent information-gaps paper, an untitled arXiv page, a coding-harness paper, Pydantic harness docs, a search-agent benchmark), and the eighth is a newsletter with a generic 'recursive execution quality' prompt, so the apparent demand for new Shadow infrastructure comes from the scout's template. I read only titles and summaries in this run, not the sources, and none shows a missing Shadow behaviour. A technical contribution has no demonstrated gap to fill; using an incumbent does not apply, because MobileUse and the Pydantic AI harness are not platforms a Shadow workload runs on; doing nothing about the signals costs nothing. The one operational move this loop kept proposing, confirming closure of the four Oct 17-21 probes, has now gone fourteen consecutive runs without evidence it reached an executor, and I had no tool access in this run, so their status remains unverified. Proposing it a fifteenth time would benefit no one, so this run is observation only. No commercial hypothesis is added; no buyer is behind any of these signals.
+The scout's template, not the frontier, is still generating the apparent demand for new Shadow infrastructure: seven of the eight signals carry the identical 'operator runtime' summary on unrelated pages (a governance-theory paper, the MobileUse Android agent repo, a multi-agent information-gaps paper, an untitled arXiv page, a coding-harness paper, Pydantic harness docs, a search-agent benchmark), and the eighth is a newsletter with a generic 'recursive execution quality' prompt. I read only titles and summaries in this run, not the sources, and none shows a missing Shadow behaviour. Using an incumbent does not apply, because MobileUse and the Pydantic AI harness are not platforms a Shadow workload runs on. A technical contribution has no demonstrated gap to fill, and doing nothing about the signals costs nothing. The one operational item, confirming closure of the four Oct 17-21 probes (20261017T131922, 20261019T132106, 20261020T152055, 20261021T161916), has been proposed in at least fourteen consecutive logged runs with no evidence it reached an executor. I had no tool access in this run, so their status remains unverified, and proposing it again here would be activity without a return. No commercial hypothesis is added; no buyer is behind any of these signals.
 
 ## Doctrine
-When the same summary text appears on unrelated sources, treat it as evidence about the scout rather than the frontier; and when a proposal has been repeated without evidence that it reached an executor, stop repeating it and report the repetition itself as the finding.
+A proposal repeated without evidence that it reached an executor is a routing defect to be stated once, not a bet to be re-issued; when the inputs are unchanged and nothing can be verified, the loop's output is an observation.
 
 ## Proof Artifact
 
@@ -27,10 +27,10 @@ Next action:
 - 1Introduction Skip to main content Report GitHub Issue × Title: Content selection saved. Describe the issue below: Description: Submit without GitHub Submit in
 
 ## Scale Packets
-- operator_doctrine: promoted (e8762fbf079a)
+- operator_doctrine: promoted (940dbbd1bbf6)
 
 ## Latest Promotions
-- operator_doctrine: already_persisted (e8762fbf079a)
+- operator_doctrine: already_persisted (940dbbd1bbf6)
 
 ## Receipts
 - State: `state/revenue/frontier_artifact_pack.json`
