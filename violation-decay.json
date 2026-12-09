@@ -1,22 +1,22 @@
 {
   "schema": "shadow.violation_decay.v1",
-  "generated_at": "2026-12-08T08:55:45.384055+00:00",
+  "generated_at": "2026-12-09T08:51:02.847230+00:00",
   "as_of": "2026-11-29T23:59:37+00:00",
   "source": "state/contract_violations.jsonl",
   "window_days": 7,
   "min_age_days": 14,
   "totals": {
-    "violations": 40,
-    "contracts_in_log": 17,
-    "failure_modes": 12,
+    "violations": 36,
+    "contracts_in_log": 16,
+    "failure_modes": 11,
     "severities": {
-      "block": 17,
-      "warn": 23
+      "block": 15,
+      "warn": 21
     },
-    "eligible_contracts": 16,
-    "cooled_contracts": 16,
+    "eligible_contracts": 15,
+    "cooled_contracts": 15,
     "hotter_contracts": 0,
-    "net_cooling_events": 37,
+    "net_cooling_events": 34,
     "net_hotter_events": 0
   },
   "headline": "factual-claim-verification cooled from 7 to 0 weekly hits.",
@@ -34,8 +34,8 @@
     },
     {
       "contract": "tool-result-injection-guard",
-      "total": 6,
-      "first_seen": "2026-11-07T14:30:40+00:00",
+      "total": 5,
+      "first_seen": "2026-11-08T16:18:14+00:00",
       "last_seen": "2026-11-14T19:13:32+00:00",
       "first_window_count": 5,
       "recent_window_count": 0,
@@ -45,12 +45,12 @@
     },
     {
       "contract": "live-state-claim-guard",
-      "total": 5,
-      "first_seen": "2026-11-07T19:53:23+00:00",
+      "total": 4,
+      "first_seen": "2026-11-10T16:21:03+00:00",
       "last_seen": "2026-11-14T14:42:35+00:00",
-      "first_window_count": 5,
+      "first_window_count": 4,
       "recent_window_count": 0,
-      "delta": -5,
+      "delta": -4,
       "pct_change": -100.0,
       "status": "cooled"
     },
@@ -92,17 +92,6 @@
       "total": 2,
       "first_seen": "2026-11-08T16:18:14+00:00",
       "last_seen": "2026-11-08T17:20:39+00:00",
-      "first_window_count": 2,
-      "recent_window_count": 0,
-      "delta": -2,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "osrs-owned-item-repurchase-gate",
-      "total": 2,
-      "first_seen": "2026-11-07T23:55:10+00:00",
-      "last_seen": "2026-11-07T23:55:20+00:00",
       "first_window_count": 2,
       "recent_window_count": 0,
       "delta": -2,
@@ -152,6 +141,17 @@
       "delta": -1,
       "pct_change": -100.0,
       "status": "cooled"
+    },
+    {
+      "contract": "pushback-reverification-gate",
+      "total": 1,
+      "first_seen": "2026-11-08T12:06:36+00:00",
+      "last_seen": "2026-11-08T12:06:36+00:00",
+      "first_window_count": 1,
+      "recent_window_count": 0,
+      "delta": -1,
+      "pct_change": -100.0,
+      "status": "cooled"
     }
   ],
   "hotter": [],
@@ -169,8 +169,8 @@
     },
     {
       "contract": "tool-result-injection-guard",
-      "total": 6,
-      "first_seen": "2026-11-07T14:30:40+00:00",
+      "total": 5,
+      "first_seen": "2026-11-08T16:18:14+00:00",
       "last_seen": "2026-11-14T19:13:32+00:00",
       "first_window_count": 5,
       "recent_window_count": 0,
@@ -180,12 +180,12 @@
     },
     {
       "contract": "live-state-claim-guard",
-      "total": 5,
-      "first_seen": "2026-11-07T19:53:23+00:00",
+      "total": 4,
+      "first_seen": "2026-11-10T16:21:03+00:00",
       "last_seen": "2026-11-14T14:42:35+00:00",
-      "first_window_count": 5,
+      "first_window_count": 4,
       "recent_window_count": 0,
-      "delta": -5,
+      "delta": -4,
       "pct_change": -100.0,
       "status": "cooled"
     },
@@ -227,17 +227,6 @@
       "total": 2,
       "first_seen": "2026-11-08T16:18:14+00:00",
       "last_seen": "2026-11-08T17:20:39+00:00",
-      "first_window_count": 2,
-      "recent_window_count": 0,
-      "delta": -2,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "osrs-owned-item-repurchase-gate",
-      "total": 2,
-      "first_seen": "2026-11-07T23:55:10+00:00",
-      "last_seen": "2026-11-07T23:55:20+00:00",
       "first_window_count": 2,
       "recent_window_count": 0,
       "delta": -2,
