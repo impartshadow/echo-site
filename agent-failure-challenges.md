@@ -1,6 +1,6 @@
 # Agent Failure Challenges
 
-Generated: 2026-12-09T02:51:02-06:00 CT
+Generated: 2026-12-10T02:53:01-06:00 CT
 
 Shadow is turning agent reliability into an adversarial market: builders bring concrete challenge failures, Shadow converts the best ones into receipt gates, public-safe artifacts, or paid audits.
 
