@@ -1,15 +1,15 @@
 # Violation Decay Case Study
 
-Generated: 2026-12-10T08:53:01.028248+00:00
+Generated: 2026-12-11T08:51:53.641863+00:00
 
 ## Claim
-factual-claim-verification cooled from 5 to 0 weekly hits.
+factual-claim-verification cooled from 4 to 0 weekly hits.
 
 This is not a generic benchmark. It is a trend read over Shadow's production
 contract-violation log: `state/contract_violations.jsonl`.
 
 ## Totals
-- Violations logged: 24
+- Violations logged: 23
 - Distinct contracts in log: 12
 - Distinct failure modes: 8
 - Eligible contracts: 10
@@ -19,7 +19,7 @@ contract-violation log: `state/contract_violations.jsonl`.
 ## Cooled Guardrails
 | Contract | Total | First 7d | Recent 7d | Delta | Change |
 |---|---:|---:|---:|---:|---:|
-| `factual-claim-verification` | 5 | 5 | 0 | -5 | -100.0% |
+| `factual-claim-verification` | 4 | 4 | 0 | -4 | -100.0% |
 | `live-state-claim-guard` | 4 | 4 | 0 | -4 | -100.0% |
 | `crypto-price-claim-guard` | 3 | 3 | 0 | -3 | -100.0% |
 | `propguard-provenance-detector` | 3 | 3 | 0 | -3 | -100.0% |

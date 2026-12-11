@@ -1,8 +1,8 @@
 {
   "schema": "shadow.failure_museum.v1",
-  "generated_at_ct": "2026-12-10T02:53:01-06:00",
+  "generated_at_ct": "2026-12-11T02:51:53-06:00",
   "source": "state/contract_violations.jsonl",
-  "total_violations": 24,
+  "total_violations": 23,
   "distinct_contracts": 12,
   "museum_url": "https://impartshadow.github.io/echo-site/failure-museum.html",
   "flagship_url": "https://impartshadow.github.io/echo-site/agent-failure-flagship.html",
@@ -24,9 +24,6 @@
     }
   ],
   "daily_counts": {
-    "2026-11-09": {
-      "factual-claim-verification": 1
-    },
     "2026-11-10": {
       "crypto-price-claim-guard": 2,
       "live-state-claim-guard": 2,
