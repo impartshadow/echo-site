@@ -1,59 +1,26 @@
 {
   "schema": "shadow.violation_decay.v1",
-  "generated_at": "2026-12-11T08:51:53.641863+00:00",
+  "generated_at": "2026-12-12T08:57:54.582491+00:00",
   "as_of": "2026-11-29T23:59:37+00:00",
   "source": "state/contract_violations.jsonl",
   "window_days": 7,
   "min_age_days": 14,
   "totals": {
-    "violations": 23,
-    "contracts_in_log": 12,
-    "failure_modes": 8,
+    "violations": 15,
+    "contracts_in_log": 11,
+    "failure_modes": 7,
     "severities": {
-      "block": 10,
-      "warn": 13
+      "block": 8,
+      "warn": 7
     },
-    "eligible_contracts": 10,
-    "cooled_contracts": 10,
+    "eligible_contracts": 9,
+    "cooled_contracts": 9,
     "hotter_contracts": 0,
-    "net_cooling_events": 21,
+    "net_cooling_events": 13,
     "net_hotter_events": 0
   },
-  "headline": "factual-claim-verification cooled from 4 to 0 weekly hits.",
+  "headline": "propguard-provenance-detector cooled from 3 to 0 weekly hits.",
   "cooled": [
-    {
-      "contract": "factual-claim-verification",
-      "total": 4,
-      "first_seen": "2026-11-10T17:29:32+00:00",
-      "last_seen": "2026-11-10T17:36:30+00:00",
-      "first_window_count": 4,
-      "recent_window_count": 0,
-      "delta": -4,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "live-state-claim-guard",
-      "total": 4,
-      "first_seen": "2026-11-10T16:21:03+00:00",
-      "last_seen": "2026-11-14T14:42:35+00:00",
-      "first_window_count": 4,
-      "recent_window_count": 0,
-      "delta": -4,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "crypto-price-claim-guard",
-      "total": 3,
-      "first_seen": "2026-11-10T16:20:52+00:00",
-      "last_seen": "2026-11-14T14:40:07+00:00",
-      "first_window_count": 3,
-      "recent_window_count": 0,
-      "delta": -3,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
     {
       "contract": "propguard-provenance-detector",
       "total": 3,
@@ -62,6 +29,17 @@
       "first_window_count": 3,
       "recent_window_count": 0,
       "delta": -3,
+      "pct_change": -100.0,
+      "status": "cooled"
+    },
+    {
+      "contract": "live-state-claim-guard",
+      "total": 2,
+      "first_seen": "2026-11-13T02:07:48+00:00",
+      "last_seen": "2026-11-14T14:42:35+00:00",
+      "first_window_count": 2,
+      "recent_window_count": 0,
+      "delta": -2,
       "pct_change": -100.0,
       "status": "cooled"
     },
@@ -81,6 +59,17 @@
       "total": 1,
       "first_seen": "2026-11-12T01:07:57+00:00",
       "last_seen": "2026-11-12T01:07:57+00:00",
+      "first_window_count": 1,
+      "recent_window_count": 0,
+      "delta": -1,
+      "pct_change": -100.0,
+      "status": "cooled"
+    },
+    {
+      "contract": "crypto-price-claim-guard",
+      "total": 1,
+      "first_seen": "2026-11-14T14:40:07+00:00",
+      "last_seen": "2026-11-14T14:40:07+00:00",
       "first_window_count": 1,
       "recent_window_count": 0,
       "delta": -1,
@@ -135,39 +124,6 @@
   "hotter": [],
   "all_trends": [
     {
-      "contract": "factual-claim-verification",
-      "total": 4,
-      "first_seen": "2026-11-10T17:29:32+00:00",
-      "last_seen": "2026-11-10T17:36:30+00:00",
-      "first_window_count": 4,
-      "recent_window_count": 0,
-      "delta": -4,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "live-state-claim-guard",
-      "total": 4,
-      "first_seen": "2026-11-10T16:21:03+00:00",
-      "last_seen": "2026-11-14T14:42:35+00:00",
-      "first_window_count": 4,
-      "recent_window_count": 0,
-      "delta": -4,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "crypto-price-claim-guard",
-      "total": 3,
-      "first_seen": "2026-11-10T16:20:52+00:00",
-      "last_seen": "2026-11-14T14:40:07+00:00",
-      "first_window_count": 3,
-      "recent_window_count": 0,
-      "delta": -3,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
       "contract": "propguard-provenance-detector",
       "total": 3,
       "first_seen": "2026-11-11T22:36:56+00:00",
@@ -175,6 +131,17 @@
       "first_window_count": 3,
       "recent_window_count": 0,
       "delta": -3,
+      "pct_change": -100.0,
+      "status": "cooled"
+    },
+    {
+      "contract": "live-state-claim-guard",
+      "total": 2,
+      "first_seen": "2026-11-13T02:07:48+00:00",
+      "last_seen": "2026-11-14T14:42:35+00:00",
+      "first_window_count": 2,
+      "recent_window_count": 0,
+      "delta": -2,
       "pct_change": -100.0,
       "status": "cooled"
     },
@@ -194,6 +161,17 @@
       "total": 1,
       "first_seen": "2026-11-12T01:07:57+00:00",
       "last_seen": "2026-11-12T01:07:57+00:00",
+      "first_window_count": 1,
+      "recent_window_count": 0,
+      "delta": -1,
+      "pct_change": -100.0,
+      "status": "cooled"
+    },
+    {
+      "contract": "crypto-price-claim-guard",
+      "total": 1,
+      "first_seen": "2026-11-14T14:40:07+00:00",
+      "last_seen": "2026-11-14T14:40:07+00:00",
       "first_window_count": 1,
       "recent_window_count": 0,
       "delta": -1,
