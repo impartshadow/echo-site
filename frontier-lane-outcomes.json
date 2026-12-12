@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:50:38.160208+00:00",
+  "generated_at": "2026-12-12T08:56:12.178090+00:00",
   "source": "frontier_lane_outcomes",
   "window_days": 7,
   "thesis": "Lane priority follows external evidence, not internal opinion. A lane with zero external replies, subscribers, or buyer conversations in the window is downranked automatically — in public.",
