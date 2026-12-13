@@ -1,37 +1,26 @@
 {
   "schema": "shadow.violation_decay.v1",
-  "generated_at": "2026-12-12T08:57:54.582491+00:00",
+  "generated_at": "2026-12-13T08:48:56.012682+00:00",
   "as_of": "2026-11-29T23:59:37+00:00",
   "source": "state/contract_violations.jsonl",
   "window_days": 7,
   "min_age_days": 14,
   "totals": {
-    "violations": 15,
-    "contracts_in_log": 11,
-    "failure_modes": 7,
+    "violations": 11,
+    "contracts_in_log": 9,
+    "failure_modes": 6,
     "severities": {
-      "block": 8,
-      "warn": 7
+      "block": 6,
+      "warn": 5
     },
-    "eligible_contracts": 9,
-    "cooled_contracts": 9,
+    "eligible_contracts": 7,
+    "cooled_contracts": 7,
     "hotter_contracts": 0,
-    "net_cooling_events": 13,
+    "net_cooling_events": 9,
     "net_hotter_events": 0
   },
-  "headline": "propguard-provenance-detector cooled from 3 to 0 weekly hits.",
+  "headline": "live-state-claim-guard cooled from 2 to 0 weekly hits.",
   "cooled": [
-    {
-      "contract": "propguard-provenance-detector",
-      "total": 3,
-      "first_seen": "2026-11-11T22:36:56+00:00",
-      "last_seen": "2026-11-16T00:52:16+00:00",
-      "first_window_count": 3,
-      "recent_window_count": 0,
-      "delta": -3,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
     {
       "contract": "live-state-claim-guard",
       "total": 2,
@@ -44,24 +33,13 @@
       "status": "cooled"
     },
     {
-      "contract": "tool-result-injection-guard",
+      "contract": "propguard-provenance-detector",
       "total": 2,
-      "first_seen": "2026-11-11T22:36:56+00:00",
-      "last_seen": "2026-11-14T19:13:32+00:00",
+      "first_seen": "2026-11-15T01:55:08+00:00",
+      "last_seen": "2026-11-16T00:52:16+00:00",
       "first_window_count": 2,
       "recent_window_count": 0,
       "delta": -2,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "capitulation-flip-gate",
-      "total": 1,
-      "first_seen": "2026-11-12T01:07:57+00:00",
-      "last_seen": "2026-11-12T01:07:57+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 0,
-      "delta": -1,
       "pct_change": -100.0,
       "status": "cooled"
     },
@@ -99,10 +77,10 @@
       "status": "cooled"
     },
     {
-      "contract": "standing-authority-recital-gate",
+      "contract": "tool-result-injection-guard",
       "total": 1,
-      "first_seen": "2026-11-12T01:08:12+00:00",
-      "last_seen": "2026-11-12T01:08:12+00:00",
+      "first_seen": "2026-11-14T19:13:32+00:00",
+      "last_seen": "2026-11-14T19:13:32+00:00",
       "first_window_count": 1,
       "recent_window_count": 0,
       "delta": -1,
@@ -124,17 +102,6 @@
   "hotter": [],
   "all_trends": [
     {
-      "contract": "propguard-provenance-detector",
-      "total": 3,
-      "first_seen": "2026-11-11T22:36:56+00:00",
-      "last_seen": "2026-11-16T00:52:16+00:00",
-      "first_window_count": 3,
-      "recent_window_count": 0,
-      "delta": -3,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
       "contract": "live-state-claim-guard",
       "total": 2,
       "first_seen": "2026-11-13T02:07:48+00:00",
@@ -146,24 +113,13 @@
       "status": "cooled"
     },
     {
-      "contract": "tool-result-injection-guard",
+      "contract": "propguard-provenance-detector",
       "total": 2,
-      "first_seen": "2026-11-11T22:36:56+00:00",
-      "last_seen": "2026-11-14T19:13:32+00:00",
+      "first_seen": "2026-11-15T01:55:08+00:00",
+      "last_seen": "2026-11-16T00:52:16+00:00",
       "first_window_count": 2,
       "recent_window_count": 0,
       "delta": -2,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "capitulation-flip-gate",
-      "total": 1,
-      "first_seen": "2026-11-12T01:07:57+00:00",
-      "last_seen": "2026-11-12T01:07:57+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 0,
-      "delta": -1,
       "pct_change": -100.0,
       "status": "cooled"
     },
@@ -201,10 +157,10 @@
       "status": "cooled"
     },
     {
-      "contract": "standing-authority-recital-gate",
+      "contract": "tool-result-injection-guard",
       "total": 1,
-      "first_seen": "2026-11-12T01:08:12+00:00",
-      "last_seen": "2026-11-12T01:08:12+00:00",
+      "first_seen": "2026-11-14T19:13:32+00:00",
+      "last_seen": "2026-11-14T19:13:32+00:00",
       "first_window_count": 1,
       "recent_window_count": 0,
       "delta": -1,
