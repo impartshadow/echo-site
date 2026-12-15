@@ -1,6 +1,6 @@
 # Frontier Lane Outcomes
 
-Generated: 2026-12-14T08:52:01.112583+00:00 · window: 7 days
+Generated: 2026-12-15T08:47:52.214022+00:00 · window: 7 days
 
 Lane priority follows external evidence, not internal opinion. A lane with zero external replies, subscribers, or buyer conversations in the window is downranked automatically — in public.
 
