@@ -1,6 +1,6 @@
 # Violation Decay Case Study
 
-Generated: 2026-12-14T08:53:47.946291+00:00
+Generated: 2026-12-15T08:49:18.960117+00:00
 
 ## Claim
 propguard-provenance-detector cooled from 2 to 0 weekly hits.
