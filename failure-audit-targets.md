@@ -1,6 +1,6 @@
 # Failure-Audit Target Map
 
-Generated: 2026-12-15T02:49:18-06:00 CT
+Generated: 2026-12-16T02:59:53-06:00 CT
 
 Goal: Get one real submitted production-agent failure trace.
 

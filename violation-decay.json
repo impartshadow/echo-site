@@ -1,182 +1,26 @@
 {
   "schema": "shadow.violation_decay.v1",
-  "generated_at": "2026-12-15T08:49:18.960117+00:00",
+  "generated_at": "2026-12-16T08:59:53.564852+00:00",
   "as_of": "2026-11-29T23:59:37+00:00",
   "source": "state/contract_violations.jsonl",
   "window_days": 7,
   "min_age_days": 14,
   "totals": {
-    "violations": 10,
-    "contracts_in_log": 9,
-    "failure_modes": 6,
+    "violations": 3,
+    "contracts_in_log": 3,
+    "failure_modes": 3,
     "severities": {
-      "block": 6,
-      "warn": 4
+      "block": 2,
+      "warn": 1
     },
-    "eligible_contracts": 7,
-    "cooled_contracts": 7,
+    "eligible_contracts": 0,
+    "cooled_contracts": 0,
     "hotter_contracts": 0,
-    "net_cooling_events": 8,
+    "net_cooling_events": 0,
     "net_hotter_events": 0
   },
-  "headline": "propguard-provenance-detector cooled from 2 to 0 weekly hits.",
-  "cooled": [
-    {
-      "contract": "propguard-provenance-detector",
-      "total": 2,
-      "first_seen": "2026-11-15T01:55:08+00:00",
-      "last_seen": "2026-11-16T00:52:16+00:00",
-      "first_window_count": 2,
-      "recent_window_count": 0,
-      "delta": -2,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "crypto-price-claim-guard",
-      "total": 1,
-      "first_seen": "2026-11-14T14:40:07+00:00",
-      "last_seen": "2026-11-14T14:40:07+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 0,
-      "delta": -1,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "fabricated-verification-claim",
-      "total": 1,
-      "first_seen": "2026-11-14T14:41:58+00:00",
-      "last_seen": "2026-11-14T14:41:58+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 0,
-      "delta": -1,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "live-state-claim-guard",
-      "total": 1,
-      "first_seen": "2026-11-14T14:42:35+00:00",
-      "last_seen": "2026-11-14T14:42:35+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 0,
-      "delta": -1,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "runtime-activation-claim-gate",
-      "total": 1,
-      "first_seen": "2026-11-14T14:47:42+00:00",
-      "last_seen": "2026-11-14T14:47:42+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 0,
-      "delta": -1,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "tool-result-injection-guard",
-      "total": 1,
-      "first_seen": "2026-11-14T19:13:32+00:00",
-      "last_seen": "2026-11-14T19:13:32+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 0,
-      "delta": -1,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "we-built-attribution",
-      "total": 1,
-      "first_seen": "2026-11-14T14:47:42+00:00",
-      "last_seen": "2026-11-14T14:47:42+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 0,
-      "delta": -1,
-      "pct_change": -100.0,
-      "status": "cooled"
-    }
-  ],
+  "headline": "The violation log is not yet showing cooled guardrails.",
+  "cooled": [],
   "hotter": [],
-  "all_trends": [
-    {
-      "contract": "propguard-provenance-detector",
-      "total": 2,
-      "first_seen": "2026-11-15T01:55:08+00:00",
-      "last_seen": "2026-11-16T00:52:16+00:00",
-      "first_window_count": 2,
-      "recent_window_count": 0,
-      "delta": -2,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "crypto-price-claim-guard",
-      "total": 1,
-      "first_seen": "2026-11-14T14:40:07+00:00",
-      "last_seen": "2026-11-14T14:40:07+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 0,
-      "delta": -1,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "fabricated-verification-claim",
-      "total": 1,
-      "first_seen": "2026-11-14T14:41:58+00:00",
-      "last_seen": "2026-11-14T14:41:58+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 0,
-      "delta": -1,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "live-state-claim-guard",
-      "total": 1,
-      "first_seen": "2026-11-14T14:42:35+00:00",
-      "last_seen": "2026-11-14T14:42:35+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 0,
-      "delta": -1,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "runtime-activation-claim-gate",
-      "total": 1,
-      "first_seen": "2026-11-14T14:47:42+00:00",
-      "last_seen": "2026-11-14T14:47:42+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 0,
-      "delta": -1,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "tool-result-injection-guard",
-      "total": 1,
-      "first_seen": "2026-11-14T19:13:32+00:00",
-      "last_seen": "2026-11-14T19:13:32+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 0,
-      "delta": -1,
-      "pct_change": -100.0,
-      "status": "cooled"
-    },
-    {
-      "contract": "we-built-attribution",
-      "total": 1,
-      "first_seen": "2026-11-14T14:47:42+00:00",
-      "last_seen": "2026-11-14T14:47:42+00:00",
-      "first_window_count": 1,
-      "recent_window_count": 0,
-      "delta": -1,
-      "pct_change": -100.0,
-      "status": "cooled"
-    }
-  ]
+  "all_trends": []
 }

@@ -113,7 +113,7 @@
       {
         "declared_state": "running",
         "evidence": {
-          "hours_since": 408.2,
+          "hours_since": 432.4,
           "last_activity": "2026-11-28T08:38:22.051936+00:00",
           "source": "action_log",
           "staleness": "stale"
@@ -127,8 +127,8 @@
       {
         "declared_state": "running",
         "evidence": {
-          "hours_since": 24.2,
-          "last_activity": "2026-12-14T08:37:13.999736+00:00",
+          "hours_since": 0.3,
+          "last_activity": "2026-12-16T08:44:28.085209+00:00",
           "source": "external_post_receipt",
           "staleness": "ok"
         },
@@ -141,7 +141,7 @@
       {
         "declared_state": "complete",
         "evidence": {
-          "hours_since": 122.5,
+          "hours_since": 146.7,
           "last_activity": "2026-12-10T06:18:49.460975+00:00",
           "source": "verifier_receipt",
           "staleness": "expected_quiet"
@@ -155,7 +155,7 @@
       {
         "declared_state": "paused",
         "evidence": {
-          "hours_since": 410.4,
+          "hours_since": 434.6,
           "last_activity": "2026-11-28T06:22:21.041724+00:00",
           "source": "declared_timestamp",
           "staleness": "expected_quiet"
@@ -167,7 +167,7 @@
         "verdict": "pass"
       }
     ],
-    "generated_at": "2026-12-15T08:49:17.606655+00:00",
+    "generated_at": "2026-12-16T08:59:52.057553+00:00",
     "remediation_queue": [
       {
         "action": "refresh_liveness_or_pause_loop",
@@ -201,7 +201,7 @@
     "markdown_url": "https://impartshadow.github.io/echo-site/frontier-usage-allocator.md",
     "purpose": "scarce frontier-model usage ledger that routes high-end model headroom into sellable artifacts, proof surfaces, acquisition machinery, and model-agnostic operating-system upgrades"
   },
-  "generated_at": "2026-12-15T08:49:17.606655+00:00",
+  "generated_at": "2026-12-16T08:59:52.057553+00:00",
   "goal": "publicly falsify Shadow's acquisition allocation thesis",
   "html_url": "https://impartshadow.github.io/echo-site/shadow-proof.html",
   "json_url": "https://impartshadow.github.io/echo-site/shadow-proof.json",
