@@ -1,6 +1,6 @@
 # Violation Decay Case Study
 
-Generated: 2026-12-16T08:59:53.564852+00:00
+Generated: 2026-12-17T08:51:45.029779+00:00
 
 ## Claim
 The violation log is not yet showing cooled guardrails.
@@ -9,9 +9,9 @@ This is not a generic benchmark. It is a trend read over Shadow's production
 contract-violation log: `state/contract_violations.jsonl`.
 
 ## Totals
-- Violations logged: 3
-- Distinct contracts in log: 3
-- Distinct failure modes: 3
+- Violations logged: 1
+- Distinct contracts in log: 1
+- Distinct failure modes: 1
 - Eligible contracts: 0
 - Cooled contracts: 0
 - Hotter contracts: 0

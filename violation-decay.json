@@ -1,17 +1,16 @@
 {
   "schema": "shadow.violation_decay.v1",
-  "generated_at": "2026-12-16T08:59:53.564852+00:00",
+  "generated_at": "2026-12-17T08:51:45.029779+00:00",
   "as_of": "2026-11-29T23:59:37+00:00",
   "source": "state/contract_violations.jsonl",
   "window_days": 7,
   "min_age_days": 14,
   "totals": {
-    "violations": 3,
-    "contracts_in_log": 3,
-    "failure_modes": 3,
+    "violations": 1,
+    "contracts_in_log": 1,
+    "failure_modes": 1,
     "severities": {
-      "block": 2,
-      "warn": 1
+      "block": 1
     },
     "eligible_contracts": 0,
     "cooled_contracts": 0,

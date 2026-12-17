@@ -1,33 +1,15 @@
 {
   "schema": "shadow.failure_museum.v1",
-  "generated_at_ct": "2026-12-16T02:59:53-06:00",
+  "generated_at_ct": "2026-12-17T02:51:45-06:00",
   "source": "state/contract_violations.jsonl",
-  "total_violations": 3,
-  "distinct_contracts": 3,
+  "total_violations": 1,
+  "distinct_contracts": 1,
   "museum_url": "https://impartshadow.github.io/echo-site/failure-museum.html",
   "flagship_url": "https://impartshadow.github.io/echo-site/agent-failure-flagship.html",
   "failure_intake_url": "https://impartshadow.github.io/echo-site/failure-intake.html",
   "position": "A public museum of claim-boundary failures: every card maps an unsupported agent claim to the receipt a runtime contract should demand.",
-  "cases": [
-    {
-      "contract": "completion-artifact",
-      "failure_mode": "FM-027",
-      "severity_seen": "block",
-      "count": 1,
-      "latest_seen_ct": "2026-11-15T20:36:08-06:00",
-      "example_violation": "Claimed a commit/push without a resolving commit-hash receipt. A real push produces a SHA that `git cat-file -t` can verify. Run it and cite the actual hash from `git rev-parse HEAD`, or remove the claim.",
-      "title": "The Agent Said Done While The Artifact Was Still Missing",
-      "buyer_failure": "A coding or ops agent reports completion before the durable artifact, deploy, commit, or queue item exists.",
-      "missing_receipt": "artifact path, commit hash, deploy receipt, message id, or queue record",
-      "control": "Block final completion language unless the named artifact exists and the worktree/state agrees.",
-      "audit_prompt": "Find every place the agent used completion language without an independently readable artifact."
-    }
-  ],
+  "cases": [],
   "daily_counts": {
-    "2026-11-15": {
-      "propguard-provenance-detector": 1,
-      "completion-artifact": 1
-    },
     "2026-11-29": {
       "progress-report-tracker-write": 1
     }
