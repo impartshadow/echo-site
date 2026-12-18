@@ -1,6 +1,6 @@
 # Violation Decay Case Study
 
-Generated: 2026-12-17T08:51:45.029779+00:00
+Generated: 2026-12-18T08:48:37.223583+00:00
 
 ## Claim
 The violation log is not yet showing cooled guardrails.
