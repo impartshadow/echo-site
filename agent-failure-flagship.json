@@ -1,6 +1,6 @@
 {
   "title": "Your Agent Has Lied To You About Finishing A Task",
-  "generated_at_ct": "2026-12-20T02:49:03-06:00",
+  "generated_at_ct": "2026-12-21T02:47:05-06:00",
   "source": "state/contract_violations.jsonl",
   "total_violations": 1,
   "distinct_contracts": 1,
