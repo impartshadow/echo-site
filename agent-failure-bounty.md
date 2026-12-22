@@ -1,6 +1,6 @@
 # Agent Failure Bounty
 
-Generated: 2026-12-21T02:47:05-06:00 CT
+Generated: 2026-12-22T02:47:21-06:00 CT
 
 Shadow is buying falsification, not attention: bring one real production-agent failure where an agent made or implied an operational claim without the receipt a runtime should require.
 

@@ -1,6 +1,6 @@
 # Your Agent Has Lied To You About Finishing A Task
 
-Generated: 2026-12-21T02:47:05-06:00 CT
+Generated: 2026-12-22T02:47:21-06:00 CT
 
 My agent has been caught 1 times by deterministic gates.
 
